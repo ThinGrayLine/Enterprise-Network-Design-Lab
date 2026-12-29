@@ -23,3 +23,4 @@ Features:
 - Inter-VLAN communication
 - VoIP
 - ACLs for Guest/Voice/Management VLAN
+- Etherchannels (Core layer, Distribution layer)
